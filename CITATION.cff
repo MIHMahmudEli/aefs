@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: "AEFS: An Adaptive Explainable Feature Selection Framework for Cross-Project Software Defect Prediction"
+message: "If you use this software, harmonized datasets, or experimental artifacts, please cite this repository and the Hugging Face checkpoints archive."
+type: software
+authors:
+  - family-names: Hossain
+    given-names: Mohsin Ibna
+    orcid: "https://orcid.org/0009-0003-9123-9040"
+    affiliation: "American International University-Bangladesh"
+  - family-names: Jenny
+    given-names: Tasnim Bari
+    orcid: "https://orcid.org/0009-0003-5206-1657"
+    affiliation: "American International University-Bangladesh"
+  - family-names: Shornaly
+    given-names: Afroja Hoque
+    orcid: "https://orcid.org/0009-0000-8624-8522"
+    affiliation: "American International University-Bangladesh"
+  - family-names: Mazumder
+    given-names: Md. Khairul Alam
+    affiliation: "American International University-Bangladesh"
+  - family-names: Baul
+    given-names: Saikat
+    affiliation: "American International University-Bangladesh"
+  - family-names: Islam
+    given-names: Md Rakibul
+    affiliation: "Mälardalen University"
+  - family-names: Mridha
+    given-names: Muhammad Firoz
+    affiliation: "American International University-Bangladesh"
+repository-code: "https://github.com/MIHMahmudEli/aefs"
+url: "https://huggingface.co/datasets/MohsinElis/AEFS_Checkpoints"
+license: MIT
+keywords:
+  - cross-project defect prediction
+  - feature selection
+  - TreeSHAP
+  - explainable artificial intelligence
+  - sequential forward selection
+  - software metrics

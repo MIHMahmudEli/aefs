@@ -1,0 +1,26 @@
+# Secrets & environment
+.env
+**/.env
+*.env
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated figure exports and local HF download snapshots
+outputs/
+results/hf_verified/hf_snapshot/
+results/.cache/
+
+# OS & IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
